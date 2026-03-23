@@ -1,4 +1,4 @@
-# ThunderMail - Email Mass Sender
+# EMAIL BOMBER
 
 ![Python Version](https://img.shields.io/badge/python-3.7+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-red.svg)
@@ -19,8 +19,8 @@
 ## 🔧 Installation
 
 ```bash
-git clone https://github.com/underscore000/thundermail.git
-cd thundermail
+git clone https://github.com/underscore000/EmailBomber.git
+cd Email_Bomber
 pip install -r requirements.txt
 ⚙️ Configuration
 Create .env file:
@@ -35,8 +35,8 @@ Follow interactive prompts for recipient, subject, message, count, and delay.
 
 📁 Structure
 text
-thundermail/
-├── email_sender.py      # Main app
+Email_Bomber/
+├── main.py      # Main app
 ├── .env                 # Credentials
 ├── logs/                # Daily logs
 └── requirements.txt     # Dependencies
